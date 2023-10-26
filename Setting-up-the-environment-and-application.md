@@ -1,0 +1,12 @@
+Following is instructions on how to clone and set up this repository to make changes.
+
+# Cloning in the Repository
+Go to the directory where you want to create the workspace in a terminal
+execute:
+```
+git clone https://github.com/mtulepkaliev/CS3300PROJ.git
+```
+This will clone in the github repo to a folder in the working directory named CS3300PROJ.
+
+# Setting up python venv
+Change directory into the 
