@@ -17,8 +17,9 @@ python3 -m venv venv
 to create a virtual environment.
 
 ```
-source venv/bin/activate```
+source venv/bin/activate
+```
 to activate the venv.
 and 
-``` pip install -r requirements.txt```
+``` pip install -r requirements.txt ```
 to install the required packages.
