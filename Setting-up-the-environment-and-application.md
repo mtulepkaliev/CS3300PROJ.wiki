@@ -24,6 +24,9 @@ to activate the venv
 ``` pip install -r requirements.txt ```
 to install the required packages.
 
+# Propagating migrations
+To apply all database migrations to bring your local copy of the db to match the structure defined, run ```python manage.py migrate```
+
 # Running the app
 To run the server open a new terminal window and enter ``` python manage.py runserver ```.
 
