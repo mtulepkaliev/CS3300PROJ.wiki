@@ -24,6 +24,7 @@ to activate the venv
 ``` pip install -r requirements.txt ```
 to install the required packages.
 
-to run the server open a new terminal window and enter ``` python manage.py runserver ```.
+# Running the app
+To run the server open a new terminal window and enter ``` python manage.py runserver ```.
 
 you should now be able to access the website at http://127.0.0.1:8000
