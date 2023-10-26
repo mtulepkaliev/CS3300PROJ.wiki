@@ -9,4 +9,16 @@ git clone https://github.com/mtulepkaliev/CS3300PROJ.git
 This will clone in the github repo to a folder in the working directory named CS3300PROJ.
 
 # Setting up python venv
-Change directory into the 
+Change directory into the CS3300PROJ folder.
+run
+```
+python3 -m venv venv
+```
+to create a virtual environment.
+
+```
+source venv/bin/activate```
+to activate the venv.
+and 
+``` pip install -r requirements.txt```
+to install the required packages.
