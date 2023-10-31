@@ -1,0 +1,18 @@
+# Views
+- index (loads home page)
+- taskListView
+    - generic list view
+    - get_queryset is overridden to sort by completeness,deadline,and priority
+- taskDetailView
+   - generic detail view
+- taskCreateView
+   - if POST request then creates task with form
+   - if GET request renders task form
+- taskUpdateView
+    - identical to create view but form instance is existing task
+- taskDeleteView
+    - if POST request then deletes specified task
+    - if GET request then renders delete confirmation page
+- taskToggleCompleteView
+    - modifies task to negate complete bool and saves to DB
+    - redirects to calling page for seamless transition
