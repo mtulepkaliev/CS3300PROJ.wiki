@@ -7,7 +7,8 @@
 - deadline: DateTimeField (Nullable)
 - priority : IntegerField (Choices 1,2,3 correspond to High,Medium,Low priority)
 - parent_task : ForeignKey references another task
-- department : 200 char CharField (limited to department choices) (will be removed in future version)
+- departments : Many to Many field that References Department Model
+- assignedStudents : Many to Many fields that References Students
 
 ## Properties
 Properties allow access that values that would normally be called as functions
@@ -32,6 +33,28 @@ returns all child tasks of this task, includes grandchild,grandchild tasks, ect.
                         childTasks = childTasks | task.child_tasks
                 return childTasks
 ```
+
+## Helper Functions
+### updatePermissions(self,departmentSet,studentSet)
+Updates task's object specific permissions given the task's deparmtents and assigned students, see object level permissions for more details
+
+# Department
+## Department Fields
+- name : 200 char CharField
+- description : 100 char TextField
+- memberGroup : OneToOne relationship with Group
+- leaderGroup : OneToOne relationship with Group
+
+## Department Properties
+- member_list : Returns the set of all students that are members of this department
+- leader_list : Returns the set of all students that are leaders of this department
+
+# Student
+## Student Fields
+- user : OneToOne relationship with django user object
+- first_name : 200 char CharField
+- last_name : 200 char CharField
+
 
 
 
