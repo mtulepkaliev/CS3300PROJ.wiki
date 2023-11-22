@@ -55,6 +55,9 @@ Updates task's object specific permissions given the task's deparmtents and assi
 - first_name : 200 char CharField
 - last_name : 200 char CharField
 
+## Student Helper Functions
+- getMembership() : gets a list of all departments the student is a member of
+- updateMembership(departmentSet) : updates the student's membership to the departments in departmentSet
 
 
 

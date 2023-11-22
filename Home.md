@@ -7,3 +7,10 @@ Welcome to the CS3300PROJ wiki!
 - [Model Documentation](./Model-Documentation)
 - [URL Documentation](./URLs)
 - [View Documentation](./Views)
+- [Permission Documentation](./Permissions)
+
+# Testing
+- [Testing Documentation](./Testing)
+
+# Comments on the project
+- [Caveats, Improvements, and TODOs](./Caveats-Improvements-and-TODOs)
